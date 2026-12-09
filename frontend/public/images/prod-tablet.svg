@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F8FAFC"/>
+  <defs>
+    <linearGradient id="screenGrad" x1="170" y1="140" x2="620" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="tabShadow" x="120" y="100" width="560" height="630" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="385" cy="675" rx="230" ry="22" fill="#CBD5E1" opacity="0.5"/>
+  <g filter="url(#tabShadow)">
+    <rect x="175" y="125" width="380" height="530" rx="28" fill="#1E293B" stroke="#94A3B8" stroke-width="4"/>
+    <rect x="193" y="143" width="344" height="494" rx="18" fill="url(#screenGrad)"/>
+    <!-- Abstract Wallpaper Waves -->
+    <path d="M193 410C280 340 430 470 537 375V619C537 628.941 528.941 637 519 637H211C201.059 637 193 628.941 193 619V410Z" fill="#38BDF8" opacity="0.32"/>
+    <path d="M193 485C300 430 410 550 537 460V619C537 628.941 528.941 637 519 637H211C201.059 637 193 628.941 193 619V485Z" fill="#EFF6FF" opacity="0.22"/>
+    <circle cx="365" cy="134" r="3.5" fill="#64748B"/>
+    <!-- Stylus Pen -->
+    <g transform="rotate(14 605 415)">
+      <rect x="595" y="160" width="22" height="470" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+      <polygon points="595,620 617,620 606,654" fill="#334155"/>
+      <rect x="595" y="220" width="22" height="44" fill="#2563EB" opacity="0.85"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F8FAFC"/>
+  <defs>
+    <linearGradient id="routerBody" x1="160" y1="420" x2="640" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="rShadow" x="100" y="160" width="600" height="490" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <ellipse cx="400" cy="605" rx="260" ry="24" fill="#CBD5E1" opacity="0.55"/>
+  <g filter="url(#rShadow)">
+    <!-- 6 High-Gain Antennas -->
+    <path d="M210 435L175 215" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M285 430L270 195" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M360 428L355 185" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M440 428L445 185" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M515 430L530 195" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M590 435L625 215" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <!-- Sleek Chassis -->
+    <path d="M140 445L205 400H595L660 445L640 535H160L140 445Z" fill="url(#routerBody)" stroke="#475569" stroke-width="2.5"/>
+    <rect x="160" y="490" width="480" height="46" rx="10" fill="#0B1120"/>
+    <!-- LED Bar -->
+    <circle cx="235" cy="513" r="5" fill="#38BDF8"/>
+    <circle cx="265" cy="513" r="5" fill="#38BDF8"/>
+    <circle cx="295" cy="513" r="5" fill="#22C55E"/>
+    <circle cx="325" cy="513" r="5" fill="#38BDF8"/>
+    <rect x="370" y="509" width="180" height="8" rx="4" fill="#1D4ED8"/>
+  </g>
+</svg>

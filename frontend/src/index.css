@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-nx-accent: #0062ff;
+  --color-nx-accent-hover: #004ed6;
+  --color-nx-tint: #eef4ff;
+  --color-nx-ink: #111827;
+  --color-nx-muted: #6b7280;
+  --color-nx-canvas: #f7f8fa;
+  --color-nx-surface: #ffffff;
+  --color-nx-border: #e5e7eb;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #f7f8fa;
+    color: #111827;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.nx-scroll::-webkit-scrollbar,
+.novatech-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.nx-scroll::-webkit-scrollbar-track,
+.novatech-scroll::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+.nx-scroll::-webkit-scrollbar-thumb,
+.novatech-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+.nx-scroll::-webkit-scrollbar-thumb:hover,
+.novatech-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-fade-up {
+  animation: fade-up 0.2s ease-out;
+}
