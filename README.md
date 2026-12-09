@@ -6,6 +6,8 @@ A modern, full-stack Bangladeshi technology e-commerce storefront and administra
 
 ## Screenshots
 
+## Screenshots
+
 ### Storefront Homepage
 ![NumanX Storefront Homepage](docs/screenshots/homepage.png)
 
@@ -16,7 +18,6 @@ A modern, full-stack Bangladeshi technology e-commerce storefront and administra
 ![NumanX Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
 ---
-
 ## Overview & Key Features
 
 ### Storefront & Discovery
